@@ -13,7 +13,7 @@ public class MediaNotas{
             
         } 
         double media = soma/notas.size();
-        System .out.print("Media: "+ media);
+        System .out.println("Media: "+ media);
         int acima = 0;
         for (double nota : notas) {
             if
@@ -21,17 +21,25 @@ public class MediaNotas{
                 acima++;
                 
             }
-        }System.out.print("Acima da media:"+ acima);
+        }System.out.println("Acima da media:"+ acima);
 
         double maior = notas.get(0);
         for(double nota: notas){ 
-            if (nota> maior) {
+            if (nota > maior) {
                 maior = nota;
 
             } 
 
         }
-            System.out.print("Maior nota : "+ maior);
+            System.out.println("Maior nota : "+ maior);
+            double menor = notas.get(0);
+            for (double nota:notas){
+                if (nota < menor){
+                    menor = nota;
+                }
+                
+            } 
+            System.out.println("Menor nota:" + menor);
 
         }
     } 
