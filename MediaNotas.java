@@ -7,13 +7,7 @@ public class MediaNotas{
         notas.add(5.0);
         notas.add(9.0);
         notas.add(6.0); 
-        double soma = 0;
-        for ( double nota : notas) {
-            soma += nota;
-            
-        } 
-        double media = soma/notas.size();
-        System .out.println("Media: "+ media);
+double media= calcularMedia(notas);        System .out.println("Media: "+ media);
         int acima = 0;
         for (double nota : notas) {
             if
@@ -41,6 +35,19 @@ public class MediaNotas{
             } 
             System.out.println("Menor nota:" + menor);
 
+        } 
+        static double calcularMedia(ArrayList<Double> notas) {
+            double soma = 0; 
+            for  (double nota : notas) {
+                soma += nota;
+
+            }
+            return soma /notas.size();
         }
-    } 
+           
+
+
+
+        }
+    
     
