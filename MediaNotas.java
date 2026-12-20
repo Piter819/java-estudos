@@ -17,15 +17,7 @@ double media= calcularMedia(notas);        System .out.println("Media: "+ media)
             }
         }System.out.println("Acima da media:"+ acima);
 
-        double maior = notas.get(0);
-        for(double nota: notas){ 
-            if (nota > maior) {
-                maior = nota;
-
-            } 
-
-        }
-            System.out.println("Maior nota : "+ maior);
+double maior = maiorNota(notas);            System.out.println("Maior nota : "+ maior);
             double menor = notas.get(0);
             for (double nota:notas){
                 if (nota < menor){
@@ -44,7 +36,15 @@ double media= calcularMedia(notas);        System .out.println("Media: "+ media)
             }
             return soma /notas.size();
         }
-           
+        static double maiorNota(ArrayList<Double> notas) {
+            double maior = notas.get(0) ;
+            for(double nota : notas) {
+                if (nota> maior) {
+                    maior = nota;
+                }
+            } 
+            return maior;
+        }   
 
 
 
