@@ -8,14 +8,8 @@ public class MediaNotas{
         notas.add(9.0);
         notas.add(6.0); 
 double media= calcularMedia(notas);        System .out.println("Media: "+ media);
-        int acima = 0;
-        for (double nota : notas) {
-            if
-            (nota > media){
-                acima++;
-                
-            }
-        }System.out.println("Acima da media:"+ acima);
+   int acima = contarAcimaDaMedia(notas, media);     
+   System.out.println("Acima da media:"+ acima);
 
 double maior = maiorNota(notas);            System.out.println("Maior nota : "+ maior);
 double menor =menorNota(notas);            System.out.println("Menor nota:" + menor);
@@ -49,8 +43,19 @@ for (double nota : notas){
 return menor ;
 }
 
-
+static int contarAcimaDaMedia(ArrayList<Double> notas, double media) {
+    int acima = 0;
+    for (double nota: notas){
+        if (nota> media) {
+            acima++;
+           
 
         }
+    }
+ return acima;
+}
+
+        }             
+
     
     
