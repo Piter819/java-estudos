@@ -12,4 +12,9 @@ for nota in notas:
 print("Media:", media)
 print("Maior nota:", maior)
 print("Menor nota:", menor)
-print("Acima da Media:", acima)
+print("Acima da Media:", acima) 
+if media >= 6.0:
+    print("Situacao: Aprovado")
+else:
+    print("Situacao: Recuperacao")
+        
