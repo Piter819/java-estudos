@@ -21,6 +21,12 @@ double menor = menorNota(notas);
 System.out.println("Menor nota: " + menor);
 int acima = contarAcimaDaMedia(notas,media);
 System.out.println("Acima da media: " + acima);
+if (media >= 6.0) {
+    System.out.println("Situacao: Aprovado");
+
+} else{ 
+  System.out.println("Situacao: Recuperacao");   
+}
 
 
 
