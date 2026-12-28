@@ -1,4 +1,7 @@
-notas = [7.0,8.0,5.0,9.0,6.0]
+notas = []
+for i in range(1, 6):
+    nota = float(input("Digite a nota: "))
+    notas.append(nota) 
 media = sum(notas) / len(notas) 
 maior = max(notas)
 menor = min(notas)
