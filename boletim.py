@@ -1,8 +1,10 @@
+def calcular_media(notas) :
+    return sum(notas) /len(notas)
 notas = []
 for i in range(1, 6):
     nota = float(input("Digite a nota: "))
     notas.append(nota) 
-media = sum(notas) / len(notas) 
+media = calcular_media(notas) 
 maior = max(notas)
 menor = min(notas)
 acima = 0
