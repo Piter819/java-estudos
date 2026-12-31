@@ -11,10 +11,13 @@ def menor_nota(notas):
     return min(notas)
 maior = maior_nota(notas)
 menor = menor_nota(notas) 
-acima = 0
-for nota in notas:
-    if nota > media:
-        acima = acima + 1
+def contar_acima(notas,media): 
+    acima = 0
+    for nota in notas:
+         if nota > media:
+            acima = acima + 1 
+    return acima 
+acima = contar_acima(notas,media) 
 print("Media:", media)
 print("Maior nota:", maior)
 print("Menor nota:", menor)
