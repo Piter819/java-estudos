@@ -5,8 +5,12 @@ for i in range(1, 6):
     nota = float(input("Digite a nota: "))
     notas.append(nota) 
 media = calcular_media(notas) 
-maior = max(notas)
-menor = min(notas)
+def maior_nota(notas) :
+    return max(notas) 
+def menor_nota(notas): 
+    return min(notas)
+maior = maior_nota(notas)
+menor = menor_nota(notas) 
 acima = 0
 for nota in notas:
     if nota > media:
